@@ -1,0 +1,86 @@
+{
+  "app": {
+    "name": "ابو صير اليوم",
+    "description": "منصة خدمات القرية"
+  },
+  "server": {
+    "host": "localhost",
+    "port": 5000,
+    "environment": "development"
+  },
+  "website": {
+    "url": "http://localhost:3000",
+    "production_url": "https://baladna.com",
+    "title": "🌾 بلدنا - منصة خدمات القرية",
+    "description": "منتجات المزارعين الطازجة • الأطباء والعيادات • أخبار القرية والتهاني"
+  },
+  "database": {
+    "type": "json",
+    "path": "data.json",
+    "backup": true
+  },
+  "api": {
+    "base_url": "http://localhost:5000/api",
+    "endpoints": {
+      "products": "/products",
+      "doctors": "/doctors",
+      "news": "/news",
+      "requests": "/requests"
+    }
+  },
+  "theme": {
+    "name": "dark-green",
+    "colors": {
+      "primary": "#2d6a4f",
+      "primary_light": "#40916c",
+      "primary_dark": "#1b4332",
+      "secondary": "#40916c",
+      "accent": "#40916c",
+      "background": "#ffffff",
+      "background_dark": "#0a0f15",
+      "text": "#1a1a1a",
+      "text_light": "#f8fafc",
+      "border": "#e0e0e0",
+      "border_dark": "#2a3642"
+    }
+  },
+  "features": {
+    "dark_mode": true,
+    "multilingual": true,
+    "rtl": true,
+    "responsive": true,
+    "pwa": false
+  },
+  "contact": {
+    "phone": "01000000000",
+    "whatsapp": "201000000000",
+    "email": "support@baladna.local",
+    "address": "القرية - محافظة"
+  },
+  "sections": [
+    {
+      "id": "market",
+      "title": "🛒 سوق القرية",
+      "subtitle": "منتجات محلية طازجة من مزارعي القرية",
+      "enabled": true
+    },
+    {
+      "id": "doctors",
+      "title": "🩺 الأطباء والعيادات",
+      "subtitle": "الأطباء والمتخصصون في قريتنا",
+      "enabled": true
+    },
+    {
+      "id": "news",
+      "title": "📰 الأخبار والتهاني",
+      "subtitle": "أخبار القرية والتهاني والتعازي",
+      "enabled": true
+    },
+    {
+      "id": "requests",
+      "title": "✉️ إرسال طلب إضافة",
+      "subtitle": "شارك معنا منتجات أو أطباء أو أخبار جديدة",
+      "enabled": true
+    }
+  ]
+}

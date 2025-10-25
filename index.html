@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2d6a4f">
+  <meta name="description" content="🌾 بلدنا - منصتك لخدمات القرية والمنتجات المحلية">
+  <title>🌾 بلدنا - منصة خدمات القرية</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <div class="header__inner">
+      <!-- Logo -->
+      <div class="header__logo">
+        <span class="logo-icon">🌾</span>
+        <div>
+          <h1 class="logo-name">بلدنا</h1>
+          <p class="logo-tagline">منصة خدمات القرية</p>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <div class="header__controls">
+        <button class="btn-theme" id="themeToggle" aria-label="تبديل الوضع">
+          <span class="icon-sun">☀️</span>
+          <span class="icon-moon">🌙</span>
+        </button>
+        <button class="btn-menu" id="menuToggle" aria-label="القائمة">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="navigation">
+      <a href="#news" class="nav__link">📰 الأخبار</a>
+      <a href="#market" class="nav__link">🛒 السوق</a>
+      <a href="#doctors" class="nav__link">🩺 الأطباء</a>
+      <a href="#contact" class="nav__link">📞 التواصل</a>
+    </nav>
+  </header>
+
+  <!-- ============ MAIN CONTENT ============ -->
+  <main class="main">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero__content">
+        <h2 class="hero__title">كل ما تحتاجه من موارد وخدمات القرية</h2>
+        <p class="hero__subtitle">منتجات المزارعين الطازجة • الأطباء والعيادات • أخبار القرية والتهاني</p>
+        
+        <!-- Hero Banner Image -->
+        <div class="banner-container">
+          <div class="banner-circle-wrapper">
+            <img id="bannerImage" class="banner__img" src="" alt="صورة بانر القرية">
+          </div>
+        </div>
+        
+        <div class="hero__actions">
+          <a href="#news" class="btn btn--primary">اقرأ الأخبار</a>
+          <a href="#market" class="btn btn--secondary">اكتشف السوق</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEWS SECTION ============ -->
+    <section id="news" class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">📰 الأخبار والتهاني</h2>
+          <p class="section__subtitle">أخبار القرية والتهاني والتعازي</p>
+        </div>
+
+        <!-- Filter -->
+        <div class="filters">
+          <select id="newsCategory" class="filter__select" aria-label="تصنيف الأخبار">
+            <option value="">كل الأخبار</option>
+          </select>
+        </div>
+
+        <!-- News Grid -->
+        <div class="grid" id="newsGrid">
+          <div class="loading">جاري التحميل...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARKET SECTION ============ -->
+    <section id="market" class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">🛒 سوق القرية</h2>
+          <p class="section__subtitle">منتجات محلية طازجة من مزارعي القرية</p>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+          <input 
+            type="search" 
+            id="productSearch" 
+            class="filter__search" 
+            placeholder="ابحث عن منتج..."
+            aria-label="بحث عن منتج"
+          >
+          <select id="productCategory" class="filter__select" aria-label="تصنيف المنتجات">
+            <option value="">كل الأصناف</option>
+          </select>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="grid" id="productGrid">
+          <div class="loading">جاري التحميل...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DOCTORS SECTION ============ -->
+    <section id="doctors" class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">🩺 الأطباء والعيادات</h2>
+          <p class="section__subtitle">الأطباء والمتخصصون في قريتنا</p>
+        </div>
+
+        <!-- Search -->
+        <div class="filters">
+          <input 
+            type="search" 
+            id="doctorSearch" 
+            class="filter__search" 
+            placeholder="ابحث عن طبيب..."
+            aria-label="بحث عن طبيب"
+          >
+        </div>
+
+        <!-- Doctors Grid -->
+        <div class="grid" id="doctorGrid">
+          <div class="loading">جاري التحميل...</div>
+        </div>
+      </div>
+    </section>
+
+<!-- ============ CONTACT SECTION ============ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">📞 تواصل معنا</h2>
+          <p class="section__subtitle">للاستفسارات والدعم الفني</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <span class="contact-icon">💬</span>
+            <strong>واتساب</strong>
+            <p>01000000000</p>
+            <a href="https://wa.me/201000000000" target="_blank" class="btn btn--small btn--primary">راسل الآن</a>
+          </div>
+          <div class="contact-card">
+            <span class="contact-icon">✉️</span>
+            <strong>البريد</strong>
+            <p>support@baladna.local</p>
+            <a href="mailto:support@baladna.local" class="btn btn--small btn--primary">أرسل بريد</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">© <span id="year"></span> <strong>بلدنا</strong> - جميع الحقوق محفوظة</p>
+      <p class="footer__credit">صُنع بـ ❤️ لخدمة القرية والأهل</p>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <div class="modal__content">
+      <button class="modal__close">&times;</button>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>

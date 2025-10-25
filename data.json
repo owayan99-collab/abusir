@@ -1,0 +1,32 @@
+{
+  "settings": {
+    "siteName": "ابو صير اليوم",
+    "tagline": "منصة خدمات القرية",
+    "primaryColor": "#2d6a4f",
+    "secondaryColor": "#b08968",
+    "accentColor": "#f4f1de",
+    "textColor": "#2d2a24",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Pyramide_de_Sahour%C3%AA_Abousir.JPG/960px-Pyramide_de_Sahour%C3%AA_Abousir.JPG",
+    "bannerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Pyramide_de_Sahour%C3%AA_Abousir.JPG/960px-Pyramide_de_Sahour%C3%AA_Abousir.JPG"
+  },
+  "products": [
+    {
+      "id": "p1",
+      "name": "عسل جبلي طبيعي",
+      "category": "منتجات النحل",
+      "price": "120 جنيه للكيلو",
+      "seller": "حسين عبد الله",
+      "contact": "01012345678",
+      "location": "قرية النخيل",
+      "image": "https://mediaaws.almasryalyoum.com/news/large/2024/11/17/2535701_0.jpg"
+    }
+  ],
+  "doctors": [],
+  "news": [],
+  "requests": [],
+  "saved_credentials": {
+    "username": "ahmed",
+    "password": "AHMED@2009",
+    "remember": true
+  }
+}
